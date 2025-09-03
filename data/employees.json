@@ -1,0 +1,132 @@
+{
+    "employees": [
+      {
+        "id": 1,
+        "name": "Gagandeep Singh",
+        "skills": ["Python", "React", "AWS", "PostgreSQL", "Docker"],
+        "experience_years": 5,
+        "projects": ["E-commerce Platform", "Healthcare Dashboard", "Payment Gateway"],
+        "availability": "available"
+      },
+      {
+        "id": 2,
+        "name": "Dr. Ram Charan Singh",
+        "skills": ["Python", "TensorFlow", "PyTorch", "Computer Vision", "Healthcare AI"],
+        "experience_years": 6,
+        "projects": ["Medical Diagnosis Platform", "X-ray Analysis System", "Patient Monitoring"],
+        "availability": "available"
+      },
+      {
+        "id": 3,
+        "name": "Kriti Sanon",
+        "skills": ["Python", "Scikit-learn", "Pandas", "Healthcare Data", "Machine Learning"],
+        "experience_years": 1,
+        "projects": ["Patient Risk Prediction", "Electronic Health Records", "Medical Analytics"],
+        "availability": "busy"
+      },
+      {
+        "id": 4,
+        "name": "Emma Thompson",
+        "skills": ["React Native", "JavaScript", "Node.js", "MongoDB", "Mobile Development"],
+        "experience_years": 3,
+        "projects": ["Mobile Banking App", "Social Media Platform", "Delivery Tracking"],
+        "availability": "available"
+      },
+      {
+        "id": 5,
+        "name": "David Kim",
+        "skills": ["Java", "Spring Boot", "AWS", "Docker", "Kubernetes", "Microservices"],
+        "experience_years": 7,
+        "projects": ["Enterprise Resource Planning", "Banking System", "Cloud Migration"],
+        "availability": "available"
+      },
+      {
+        "id": 6,
+        "name": "Lisa Wang",
+        "skills": ["React", "TypeScript", "GraphQL", "AWS", "Frontend"],
+        "experience_years": 4,
+        "projects": ["Admin Dashboard", "Customer Portal", "Real-time Analytics"],
+        "availability": "available"
+      },
+      {
+        "id": 7,
+        "name": "Dr. Preeti",
+        "skills": ["Python", "Django", "PostgreSQL", "Redis", "Backend Development"],
+        "experience_years": 5,
+        "projects": ["Content Management", "API Gateway", "User Management System"],
+        "availability": "busy"
+      },
+      {
+        "id": 8,
+        "name": "Maria Garcia",
+        "skills": ["Python", "Data Science", "Machine Learning", "SQL", "Tableau"],
+        "experience_years": 3,
+        "projects": ["Sales Analytics", "Customer Segmentation", "Forecasting Model"],
+        "availability": "available"
+      },
+      {
+        "id": 9,
+        "name": "Robert Taylor",
+        "skills": ["C#", ".NET", "Azure", "SQL Server", "DevOps"],
+        "experience_years": 6,
+        "projects": ["Enterprise Software", "Cloud Infrastructure", "CI/CD Pipeline"],
+        "availability": "available"
+      },
+      {
+        "id": 10,
+        "name": "Jennifer Lee",
+        "skills": ["Flutter", "Dart", "Firebase", "Mobile Development", "UI/UX"],
+        "experience_years": 2,
+        "projects": ["Fitness App", "Food Delivery", "Chat Application"],
+        "availability": "available"
+      },
+      {
+        "id": 11,
+        "name": "Robert Downey Jr.",
+        "skills": ["Node.js", "Express", "MongoDB", "Socket.io", "Real-time Systems"],
+        "experience_years": 4,
+        "projects": ["Chat Platform", "Live Streaming", "Notification System"],
+        "availability": "available"
+      },
+      {
+        "id": 12,
+        "name": "Sophia Martinez",
+        "skills": ["Vue.js", "JavaScript", "PHP", "Laravel", "MySQL"],
+        "experience_years": 3,
+        "projects": ["E-learning Platform", "Blog System", "Inventory Management"],
+        "availability": "busy"
+      },
+      {
+        "id": 13,
+        "name": "Daniel Anderson",
+        "skills": ["Go", "Docker", "Kubernetes", "gRPC", "Microservices"],
+        "experience_years": 5,
+        "projects": ["Container Platform", "Service Mesh", "Load Balancer"],
+        "availability": "available"
+      },
+      {
+        "id": 14,
+        "name": "Rachel Green",
+        "skills": ["Python", "FastAPI", "PostgreSQL", "Redis", "API Development"],
+        "experience_years": 3,
+        "projects": ["REST API", "Microservices Architecture", "Data Pipeline"],
+        "availability": "available"
+      },
+      {
+        "id": 15,
+        "name": "Kevin Zhang",
+        "skills": ["React", "Python", "AWS", "Terraform", "Full Stack"],
+        "experience_years": 6,
+        "projects": ["Fintech Platform", "Infrastructure Automation", "Trading System"],
+        "availability": "available"
+      },
+      {
+        "id": 16,
+        "name": "Amanda White",
+        "skills": ["Rust", "WebAssembly", "System Programming", "Performance Optimization"],
+        "experience_years": 4,
+        "projects": ["High-Performance Computing", "Game Engine", "Blockchain"],
+        "availability": "available"
+      }
+    ]
+  }
