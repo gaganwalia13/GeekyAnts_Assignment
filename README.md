@@ -1,4 +1,4 @@
-# 🤖 HR Resource Query Chatbot
+# 🤖 GeekyAnts Assignment HR ChatBot
 
 > **AI-powered HR assistant using RAG + smart search**
 
